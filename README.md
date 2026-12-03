@@ -1,4 +1,10 @@
 # Build an ML Pipeline for Short-Term Rental Prices in NYC
+
+## Project links
+
+* GitHub repository: https://github.com/oomaximus/Project-Build-an-ML-Pipeline-Starter
+* W&B project: https://wandb.ai/YOUR_WANDB_ENTITY/nyc_airbnb
+
 You are working for a property management company renting rooms and properties for short periods of 
 time on various rental platforms. You need to estimate the typical price for a given property based 
 on the price of similar properties. Your company receives new data in bulk every week. The model needs 
